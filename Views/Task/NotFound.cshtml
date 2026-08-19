@@ -1,0 +1,14 @@
+@model List<TaskModel>
+
+<div style="max-width: 500px; margin: 100px auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;">
+    <h1 style="font-size: 4rem; margin: 0; color: #e11d48; font-weight: 300;">404</h1>
+    <h2 style="font-size: 1.5rem; margin: 10px 0; color: #1f2937;">Book Not Found</h2>
+    <p style="color: #6b7280; line-height: 1.6; margin-bottom: 30px;">
+        The book or page you are looking for doesn't exist, or has been moved to another shelf.
+    </p>
+    
+    <a asp-controller="Task" asp-action="Create" 
+       style="display: inline-block; padding: 10px 20px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px; font-weight: 500; font-size: 0.95rem;">
+        Go Back Home
+    </a>
+</div>
